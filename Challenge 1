@@ -1,0 +1,49 @@
+UI/UX Daily Challenge – Mobile Splash Screen Design
+🗓 Date: August 6, 2025
+🎨 Tool: Figma
+📱 Device Frame: iPhone 13 Pro
+Challenge Goal
+Design a modern, clean splash screen for a mobile app using color theory, layout balance, and typography principles
+What I Did
+Selected an iPhone 13 Pro frame in Figma to simulate a real mobile layout.
+
+Applied a blue-to-green gradient background using calming and professional hues.
+
+Created a call-to-action rectangle button with rounded corners for a modern mobile look.
+
+Chose a high contrast color combination:
+
+Light background gradient for a fresh feel
+
+Strong blue rectangle button with white text
+
+Explored corner radius, layer positioning, and color accessibility in Figma.
+
+
+🎨 Color Theory Used
+Element	Color Code	Purpose
+Background	#CFFAFE → #38BDF8	Calm, inviting, friendly
+Button	#0284C7	Clear CTA and strong contrast
+Button Text	#FFFFFF	Maximum readability
+Shadow	rgba(0,0,0,0.2)	Depth and separation
+
+🧠 What I Learned
+How to use Figma’s frame tools to design for real device sizes
+
+Applying corner radius for modern UI appeal
+
+Using color theory to create harmony and improve usability
+
+Importance of contrast for accessibility
+
+Designing visually clean, minimalist splash screens that engage users quickly
+
+📸 Preview
+(Include a screenshot of your final design here)
+
+🔗 Next Steps
+Add animated splash screen transition
+
+Design login page continuation
+
+Explore dark mode variants
